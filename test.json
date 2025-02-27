@@ -1,0 +1,1138 @@
+{
+    "uid": "21604424",
+    "label": "Sumqayit vs Sabah",
+    "url": "/en/live/21604424",
+    "team-x": "Sumqayit",
+    "team-y": "Sabah",
+    "score": "0:1 (0:0)",
+    "match_time": "57:30",
+    "odds": {
+        "match_results": {
+            "Sumqayit to Win": "21.00",
+            "Draw": "5.40",
+            "Sabah to Win": "1.144"
+        }
+    },
+    "markets": [
+        {
+            "market_name": "Score to Reach",
+            "headers": [
+                "condition",
+                "Yes",
+                "No"
+            ],
+            "odds": [
+                [
+                    "0 - 2",
+                    "2.52",
+                    "1.46"
+                ],
+                [
+                    "0 - 3",
+                    "8.70",
+                    "1.034"
+                ],
+                [
+                    "1 - 1",
+                    "3.64",
+                    "1.24"
+                ],
+                [
+                    "1 - 2",
+                    "7.30",
+                    "1.06"
+                ]
+            ]
+        },
+        {
+            "market_name": "Result",
+            "headers": [],
+            "odds": [
+                [
+                    "Draw 5.40"
+                ],
+                [
+                    "Sabah to Win 1.144"
+                ],
+                [
+                    "Sumqayit to Win or Draw 4.333"
+                ],
+                [
+                    "Sumqayit to Win or Sabah to Win 1.086"
+                ]
+            ]
+        },
+        {
+            "market_name": "To Qualify for Semi Final",
+            "headers": [],
+            "odds": [
+                [
+                    "Sabah 1.044"
+                ]
+            ]
+        },
+        {
+            "market_name": "Match to End and Method of Qualification",
+            "headers": [
+                "condition",
+                "Yes",
+                "No"
+            ],
+            "odds": [
+                [
+                    "Extra Time",
+                    "5.40",
+                    "1.086"
+                ],
+                [
+                    "Penalty Shootout",
+                    "8.30",
+                    "1.034"
+                ],
+                [
+                    "To Qualify for Semi Final in Normal Time - Either Team",
+                    "1.086",
+                    "5.40"
+                ],
+                [
+                    "To Qualify for Semi Final in Normal Time - Sabah",
+                    "1.144",
+                    "4.333"
+                ],
+                [
+                    "To Qualify for Semi Final in Extra Time - Either Team",
+                    "10.25",
+                    "1.012"
+                ],
+                [
+                    "To Qualify for Semi Final by Penalty Shootout - Either Team",
+                    "8.30",
+                    "1.034"
+                ]
+            ]
+        },
+        {
+            "market_name": "Correct Score",
+            "headers": [
+                "Sumqayit",
+                "Draw",
+                "Sabah"
+            ],
+            "odds": [
+                [
+                    "(2 - 1) 26.00",
+                    "(1 - 1) 5.50",
+                    "(0 - 1) 2.23"
+                ],
+                [
+                    "",
+                    "(2 - 2) 38.00",
+                    "(0 - 2) 3.75"
+                ],
+                [
+                    "",
+                    "",
+                    "(1 - 2) 9.70"
+                ],
+                [
+                    "",
+                    "",
+                    "(0 - 3) 12.00"
+                ],
+                [
+                    "",
+                    "",
+                    "(1 - 3) 28.00"
+                ],
+                [
+                    "",
+                    "",
+                    "(0 - 4) 43.00"
+                ]
+            ]
+        },
+        {
+            "market_name": "Winning Margin",
+            "headers": [
+                "condition",
+                "Yes",
+                "No"
+            ],
+            "odds": [
+                [
+                    "To Win by 1 Goal - Sabah",
+                    "1.87",
+                    "1.81"
+                ],
+                [
+                    "To Win by 2 Goals - Sabah",
+                    "3.56",
+                    "1.24"
+                ],
+                [
+                    "To Win by 3 Goals - Sabah",
+                    "10.50",
+                    "1.008"
+                ],
+                [
+                    "To Win by 1 Goal - Sumqayit or Sabah",
+                    "1.79",
+                    "1.89"
+                ],
+                [
+                    "To Win by 2 Goals - Sumqayit or Sabah",
+                    "3.56",
+                    "1.24"
+                ],
+                [
+                    "To Win by 3 Goals - Sumqayit or Sabah",
+                    "10.50",
+                    "1.008"
+                ]
+            ]
+        },
+        {
+            "market_name": "Winning Method",
+            "headers": [
+                "condition",
+                "Yes",
+                "No"
+            ],
+            "odds": [
+                [
+                    "To Win to Nil - Sabah",
+                    "1.34",
+                    "2.93"
+                ],
+                [
+                    "To Win to Nil - Sumqayit or Sabah",
+                    "1.34",
+                    "2.93"
+                ]
+            ]
+        },
+        {
+            "market_name": "Team to Score + Result",
+            "headers": [
+                "condition",
+                "Yes",
+                "No"
+            ],
+            "odds": [
+                [
+                    "Both Teams to Score + Sabah to Win",
+                    "7.10",
+                    "1.056"
+                ],
+                [
+                    "Both Teams to Score + Draw",
+                    "5.40",
+                    "1.086"
+                ],
+                [
+                    "Both Teams to Score + Sumqayit to Win or Sabah to Win",
+                    "5.85",
+                    "1.091"
+                ],
+                [
+                    "Both Teams to Score + Sumqayit to Win or Draw",
+                    "4.333",
+                    "1.144"
+                ],
+                [
+                    "Both Teams to Score + Sabah to Win or Draw",
+                    "3.24",
+                    "1.285"
+                ]
+            ]
+        },
+        {
+            "market_name": "1st Half + 2nd Half",
+            "headers": [],
+            "odds": [
+                [
+                    "Draw in 1st Half + Draw in 2nd Half 5.15"
+                ],
+                [
+                    "Draw in 1st Half + Sabah (to Win 2nd Half) 1.043"
+                ]
+            ]
+        },
+        {
+            "market_name": "Full Time Result + Total Goals",
+            "headers": [
+                "condition",
+                "Yes",
+                "No"
+            ],
+            "odds": [
+                [
+                    "Sabah to Win + Total Under 2.5",
+                    "1.49",
+                    "2.40"
+                ],
+                [
+                    "Sabah to Win + Total Under 3.5",
+                    "1.23",
+                    "3.64"
+                ],
+                [
+                    "Sabah to Win + Total Under 4.5",
+                    "1.174",
+                    "4.25"
+                ],
+                [
+                    "Sabah to Win + Total Over 2.5",
+                    "4.60",
+                    "1.151"
+                ],
+                [
+                    "Draw + Total Under 2.5",
+                    "5.65",
+                    "1.099"
+                ],
+                [
+                    "Draw + Total Under 3.5",
+                    "5.65",
+                    "1.099"
+                ],
+                [
+                    "Draw + Total Under 4.5",
+                    "5.20",
+                    "1.117"
+                ],
+                [
+                    "Sumqayit to Win or Draw + Total Under 2.5",
+                    "5.65",
+                    "1.099"
+                ],
+                [
+                    "Sumqayit to Win or Draw + Total Under 3.5",
+                    "4.95",
+                    "1.131"
+                ],
+                [
+                    "Sumqayit to Win or Draw + Total Under 4.5",
+                    "4.55",
+                    "1.154"
+                ],
+                [
+                    "Sabah to Win or Draw + Total Under 2.5",
+                    "1.22",
+                    "3.74"
+                ],
+                [
+                    "Sabah to Win or Draw + Total Under 3.5",
+                    "1.033",
+                    "8.40"
+                ],
+                [
+                    "Sabah to Win or Draw + Total Over 2.5",
+                    "4.30",
+                    "1.172"
+                ],
+                [
+                    "Sumqayit to Win or Sabah to Win + Total Under 2.5",
+                    "1.49",
+                    "2.40"
+                ],
+                [
+                    "Sumqayit to Win or Sabah to Win + Total Under 3.5",
+                    "1.186",
+                    "4.10"
+                ],
+                [
+                    "Sumqayit to Win or Sabah to Win + Total Under 4.5",
+                    "1.136",
+                    "4.85"
+                ],
+                [
+                    "Sumqayit to Win or Sabah to Win + Total Over 2.5",
+                    "4.00",
+                    "1.194"
+                ]
+            ]
+        },
+        {
+            "market_name": "To Win Match with Handicap (current score difference: 1)",
+            "headers": [
+                "Sumqayit",
+                "Sabah"
+            ],
+            "odds": [
+                [
+                    "(+1.0) 2.41",
+                    "(-1.0) 1.49"
+                ],
+                [
+                    "(+1.5) 1.36",
+                    "(-1.5) 2.70"
+                ],
+                [
+                    "(+2.0) 1.038",
+                    "(-2.0) 7.10"
+                ],
+                [
+                    "(+2.5) 1.01",
+                    "(-2.5) 8.70"
+                ]
+            ]
+        },
+        {
+            "market_name": "To Win Match with Handicap (3-Way) \u00a0 \u00e2\u20ac\u00a2 Bets on the Draw With Handicap selection are considered winning bets if the number of goals for each team is equal after taking into account the selected handicap \u00e2\u20ac\u00a2 Bets on the Team to Win selection are considered winning bets if: \u00a0\u00a0\u00a0- the final goal difference between the teams is strictly over the selected negative handicap value for the selected team (if level, bets will be losing) \u00a0\u00a0\u00a0- the final goal difference between the teams is strictly under the selected positive handicap value for the selected team (if level, bets will be losing) (current score difference: 1)",
+            "headers": [
+                "condition",
+                "Sumqayit",
+                "Draw",
+                "Sabah"
+            ],
+            "odds": [
+                [
+                    "(+1.0)",
+                    "4.333",
+                    "1.87",
+                    "2.70"
+                ],
+                [
+                    "(+2.0)",
+                    "1.36",
+                    "3.56",
+                    "8.70"
+                ]
+            ]
+        },
+        {
+            "market_name": "To Win Match with Asian Handicap (current score difference: 1)",
+            "headers": [
+                "Sumqayit",
+                "Sabah"
+            ],
+            "odds": [
+                [
+                    "(0,+0.5) 6.40",
+                    "(0,-0.5) 1.053"
+                ],
+                [
+                    "(+0.5,+1.0) 3.34",
+                    "(-0.5,-1.0) 1.24"
+                ],
+                [
+                    "(+1.0,+1.5) 1.59",
+                    "(-1.0,-1.5) 2.10"
+                ],
+                [
+                    "(+1.5,+2.0) 1.196",
+                    "(-1.5,-2.0) 3.72"
+                ],
+                [
+                    "(+2.0,+2.5) 1.022",
+                    "(-2.0,-2.5) 7.90"
+                ]
+            ]
+        },
+        {
+            "market_name": "Total Goals (current total: 1)",
+            "headers": [
+                "Under",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(1.5) 2.23",
+                    "(1.5) 1.57"
+                ],
+                [
+                    "(2.0) 1.44",
+                    "(2.0) 2.43"
+                ],
+                [
+                    "(2.5) 1.20",
+                    "(2.5) 3.68"
+                ],
+                [
+                    "(3.0) 1.006",
+                    "(3.0) 9.00"
+                ],
+                [],
+                [
+                    "1.59",
+                    "2.18"
+                ]
+            ]
+        },
+        {
+            "market_name": "Total Goals (3-Way) \u00a0 \u00e2\u20ac\u00a2 Bets on the strictly Under selection are considered winning bets if the resulting number of goals is strictly lower than the selected value (if level, bets will be losing) \u00e2\u20ac\u00a2 Bets on the Exactly selection are considered winning bets if the resulting number of goals is equal to the selected value \u00e2\u20ac\u00a2 Bets on the strictly Over selection are considered winning bets if the resulting number of goals is strictly higher than the selected value (if level, bets will be losing) (current total: 1)",
+            "headers": [
+                "Under",
+                "Exactly",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(2.0) 2.23",
+                    "(2.0) 2.50",
+                    "(2.0) 3.68"
+                ],
+                [
+                    "(3.0) 1.20",
+                    "(3.0) 3.64",
+                    "(3.0) 6.35"
+                ]
+            ]
+        },
+        {
+            "market_name": "Asian Total Goals (current total: 1)",
+            "headers": [
+                "Under",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(1.5,2.0) 1.82",
+                    "(1.5,2.0) 1.80"
+                ],
+                [
+                    "(2.0,2.5) 1.285",
+                    "(2.0,2.5) 3.05"
+                ],
+                [
+                    "(2.5,3.0) 1.103",
+                    "(2.5,3.0) 5.05"
+                ]
+            ]
+        },
+        {
+            "market_name": "Total Goals (Sumqayit)",
+            "headers": [
+                "Under",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(0.5) 1.34",
+                    "(0.5) 2.93"
+                ],
+                [
+                    "(1.0) 1.012",
+                    "(1.0) 10.75"
+                ],
+                [],
+                [
+                    "3.40",
+                    "1.26"
+                ]
+            ]
+        },
+        {
+            "market_name": "Total Goals (Sumqayit) (3-Way) \u00a0 \u00e2\u20ac\u00a2 Bets on the strictly Under selection are considered winning bets if the resulting number of goals is strictly lower than the selected value (if level, bets will be losing) \u00e2\u20ac\u00a2 Bets on the Exactly selection are considered winning bets if the resulting number of goals is equal to the selected value \u00e2\u20ac\u00a2 Bets on the strictly Over selection are considered winning bets if the resulting number of goals is strictly higher than the selected value (if level, bets will be losing)",
+            "headers": [
+                "Under",
+                "Exactly",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(1.0) 1.34",
+                    "(1.0) 2.68",
+                    "(1.0) 6.85"
+                ]
+            ]
+        },
+        {
+            "market_name": "Asian Total Goals (Sumqayit)",
+            "headers": [
+                "Under",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(0.5,1.0) 1.177",
+                    "(0.5,1.0) 4.333"
+                ]
+            ]
+        },
+        {
+            "market_name": "Total Goals (Sabah)",
+            "headers": [
+                "Under",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(1.5) 1.61",
+                    "(1.5) 2.18"
+                ],
+                [
+                    "(2.0) 1.113",
+                    "(2.0) 5.30"
+                ],
+                [
+                    "(2.5) 1.049",
+                    "(2.5) 7.20"
+                ],
+                [],
+                [
+                    "1.40",
+                    "2.68"
+                ]
+            ]
+        },
+        {
+            "market_name": "Total Goals (Sabah) (3-Way) \u00a0 \u00e2\u20ac\u00a2 Bets on the strictly Under selection are considered winning bets if the resulting number of goals is strictly lower than the selected value (if level, bets will be losing) \u00e2\u20ac\u00a2 Bets on the Exactly selection are considered winning bets if the resulting number of goals is equal to the selected value \u00e2\u20ac\u00a2 Bets on the strictly Over selection are considered winning bets if the resulting number of goals is strictly higher than the selected value (if level, bets will be losing)",
+            "headers": [
+                "Under",
+                "Exactly",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(2.0) 1.61",
+                    "(2.0) 2.85",
+                    "(2.0) 7.20"
+                ]
+            ]
+        },
+        {
+            "market_name": "Asian Total Goals (Sabah)",
+            "headers": [
+                "Under",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(1.5,2.0) 1.37",
+                    "(1.5,2.0) 2.85"
+                ],
+                [
+                    "(2.5,3.0) 1.004",
+                    "(2.5,3.0) 10.50"
+                ]
+            ]
+        },
+        {
+            "market_name": "Goals",
+            "headers": [
+                "condition",
+                "Yes",
+                "No"
+            ],
+            "odds": [
+                [
+                    "Sumqayit to Score",
+                    "2.93",
+                    "1.34"
+                ],
+                [
+                    "Both Teams to Score",
+                    "2.93",
+                    "1.34"
+                ],
+                [
+                    "Sumqayit to Score - 2nd Half",
+                    "2.93",
+                    "1.34"
+                ],
+                [
+                    "Both Teams to Score - 2nd Half",
+                    "2.93",
+                    "1.34"
+                ],
+                [
+                    "Both Teams to Score in the Same Half",
+                    "2.93",
+                    "1.34"
+                ],
+                [
+                    "Any Team to Score 2 or More Goals",
+                    "2.22",
+                    "1.66"
+                ],
+                [
+                    "Both Teams to Score + Total Over 1.5",
+                    "2.93",
+                    "1.34"
+                ],
+                [
+                    "Both Teams to Score + Total Over 2.5",
+                    "5.35",
+                    "1.11"
+                ],
+                [
+                    "Both Teams to Score + Total Under 2.5",
+                    "5.50",
+                    "1.105"
+                ],
+                [
+                    "Both Teams to Score + Total Under 3.5",
+                    "3.48",
+                    "1.25"
+                ],
+                [
+                    "Both Teams to Score + Total Under 4.5",
+                    "3.04",
+                    "1.32"
+                ],
+                [
+                    "At Least One Team Not to Score + Total Under 2.5",
+                    "1.49",
+                    "2.40"
+                ],
+                [
+                    "At Least One Team Not to Score + Total Under 3.5",
+                    "1.36",
+                    "2.84"
+                ],
+                [
+                    "At Least One Team Not to Score + Total Under 4.5",
+                    "1.34",
+                    "2.93"
+                ],
+                [
+                    "Sabah to Score 2 or More Consecutive Goals",
+                    "2.43",
+                    "1.48"
+                ],
+                [
+                    "Sabah to Score 3 or More Consecutive Goals",
+                    "8.60",
+                    "1.029"
+                ],
+                [
+                    "Any Team to Score 2 or More Consecutive Goals",
+                    "2.22",
+                    "1.57"
+                ],
+                [
+                    "Any Team to Score 3 or More Consecutive Goals",
+                    "8.30",
+                    "1.034"
+                ]
+            ]
+        },
+        {
+            "market_name": "Order of Goals Scored in Match",
+            "headers": [
+                "condition",
+                "Sumqayit",
+                "Neither",
+                "Sabah"
+            ],
+            "odds": [
+                [
+                    "2",
+                    "3.74",
+                    "2.23",
+                    "2.53"
+                ],
+                [
+                    "3",
+                    "9.30",
+                    "1.20",
+                    "5.90"
+                ]
+            ]
+        },
+        {
+            "market_name": "Number of Goals",
+            "headers": [
+                "Odd",
+                "Even"
+            ],
+            "odds": [
+                [
+                    "1.59",
+                    "2.18"
+                ]
+            ]
+        },
+        {
+            "market_name": "Number of Goals (Sumqayit) (3-Way)",
+            "headers": [],
+            "odds": [
+                [
+                    "(2 or More) 14.75",
+                    ""
+                ]
+            ]
+        },
+        {
+            "market_name": "Number of Goals (Sabah) (3-Way)",
+            "headers": [],
+            "odds": [
+                [
+                    "(3 or More) 7.20",
+                    ""
+                ]
+            ]
+        },
+        {
+            "market_name": "Number of Goals (Sabah) (4-Way)",
+            "headers": [],
+            "odds": [
+                [
+                    "(3) 9.40",
+                    "(4 or More) 29.00"
+                ]
+            ]
+        },
+        {
+            "market_name": "1st Team to",
+            "headers": [
+                "condition",
+                "Sumqayit",
+                "Neither",
+                "Sabah"
+            ],
+            "odds": [
+                [
+                    "Score 2 Goals",
+                    "19.25",
+                    "1.66",
+                    "2.19"
+                ],
+                [
+                    "Score 3 Goals",
+                    "51.00",
+                    "1.04",
+                    "7.70"
+                ]
+            ]
+        },
+        {
+            "market_name": "Halves Result",
+            "headers": [
+                "condition",
+                "Yes",
+                "No"
+            ],
+            "odds": [
+                [
+                    "Sabah to Win at Least One Half",
+                    "1.144",
+                    "4.333"
+                ],
+                [
+                    "Draw in Both Halves",
+                    "5.40",
+                    "1.086"
+                ]
+            ]
+        },
+        {
+            "market_name": "Goals + Half Result",
+            "headers": [
+                "condition",
+                "Yes",
+                "No"
+            ],
+            "odds": [
+                [
+                    "Both Teams to Score in 2nd Half + Draw 2nd Half",
+                    "5.40",
+                    "1.086"
+                ],
+                [
+                    "Both Teams to Score in 2nd Half + Sabah to Win 2nd Half",
+                    "7.10",
+                    "1.056"
+                ],
+                [
+                    "Both Teams to Score in 2nd Half + Sumqayit to Win 2nd Half or Draw 2nd Half",
+                    "4.333",
+                    "1.144"
+                ],
+                [
+                    "Both Teams to Score in 2nd Half + Sumqayit to Win 2nd Half or Sabah to Win 2nd Half",
+                    "5.85",
+                    "1.091"
+                ],
+                [
+                    "Both Teams to Score in 2nd Half + Sabah to Win 2nd Half or Draw 2nd Half",
+                    "3.24",
+                    "1.285"
+                ]
+            ]
+        },
+        {
+            "market_name": "To Win 2nd Half with Handicap (3-Way) \u00a0 \u00e2\u20ac\u00a2 Bets on the Draw With Handicap selection are considered winning bets if the number of goals for each team is equal after taking into account the selected handicap \u00e2\u20ac\u00a2 Bets on the Team to Win selection are considered winning bets if: \u00a0\u00a0\u00a0- the final goal difference between the teams is strictly over the selected negative handicap value for the selected team (if level, bets will be losing) \u00a0\u00a0\u00a0- the final goal difference between the teams is strictly under the selected positive handicap value for the selected team (if level, bets will be losing) (current score difference: 1)",
+            "headers": [
+                "condition",
+                "Sumqayit",
+                "Draw",
+                "Sabah"
+            ],
+            "odds": [
+                [
+                    "(+1.0)",
+                    "4.333",
+                    "1.87",
+                    "2.70"
+                ]
+            ]
+        },
+        {
+            "market_name": "Total Goals - 2nd Half (current total: 1)",
+            "headers": [
+                "Under",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(1.5) 2.23",
+                    "(1.5) 1.57"
+                ],
+                [
+                    "(2.0) 1.44",
+                    "(2.0) 2.43"
+                ],
+                [
+                    "(2.5) 1.20",
+                    "(2.5) 3.68"
+                ],
+                [
+                    "(3.0) 1.006",
+                    "(3.0) 9.00"
+                ],
+                [],
+                [
+                    "1.59",
+                    "2.18"
+                ]
+            ]
+        },
+        {
+            "market_name": "Total Goals - 2nd Half (3-Way) \u00a0 \u00e2\u20ac\u00a2 Bets on the strictly Under selection are considered winning bets if the resulting number of goals is strictly lower than the selected value (if level, bets will be losing) \u00e2\u20ac\u00a2 Bets on the Exactly selection are considered winning bets if the resulting number of goals is equal to the selected value \u00e2\u20ac\u00a2 Bets on the strictly Over selection are considered winning bets if the resulting number of goals is strictly higher than the selected value (if level, bets will be losing) (current total: 1)",
+            "headers": [
+                "Under",
+                "Exactly",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(2.0) 2.23",
+                    "(2.0) 2.50",
+                    "(2.0) 3.68"
+                ],
+                [
+                    "(3.0) 1.20",
+                    "(3.0) 3.64",
+                    "(3.0) 6.35"
+                ]
+            ]
+        },
+        {
+            "market_name": "Asian Total Goals - 2nd Half",
+            "headers": [
+                "Under",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(1.5,2.0) 1.82",
+                    "(1.5,2.0) 1.80"
+                ],
+                [
+                    "(2.0,2.5) 1.285",
+                    "(2.0,2.5) 3.05"
+                ],
+                [
+                    "(2.5,3.0) 1.103",
+                    "(2.5,3.0) 5.05"
+                ]
+            ]
+        },
+        {
+            "market_name": "Total Goals (Sumqayit) - 2nd Half",
+            "headers": [
+                "Under",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(0.5) 1.34",
+                    "(0.5) 2.93"
+                ],
+                [
+                    "(1.0) 1.012",
+                    "(1.0) 10.75"
+                ]
+            ]
+        },
+        {
+            "market_name": "Total Goals (Sumqayit) - 2nd Half (3-Way) \u00a0 \u00e2\u20ac\u00a2 Bets on the strictly Under selection are considered winning bets if the resulting number of goals is strictly lower than the selected value (if level, bets will be losing) \u00e2\u20ac\u00a2 Bets on the Exactly selection are considered winning bets if the resulting number of goals is equal to the selected value \u00e2\u20ac\u00a2 Bets on the strictly Over selection are considered winning bets if the resulting number of goals is strictly higher than the selected value (if level, bets will be losing)",
+            "headers": [
+                "Under",
+                "Exactly",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(1.0) 1.34",
+                    "(1.0) 2.68",
+                    "(1.0) 6.85"
+                ]
+            ]
+        },
+        {
+            "market_name": "Asian Total Goals (Sumqayit) - 2nd Half",
+            "headers": [
+                "Under",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(0.5,1.0) 1.177",
+                    "(0.5,1.0) 4.333"
+                ]
+            ]
+        },
+        {
+            "market_name": "Total Goals (Sabah) - 2nd Half",
+            "headers": [
+                "Under",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(1.5) 1.61",
+                    "(1.5) 2.18"
+                ],
+                [
+                    "(2.0) 1.118",
+                    "(2.0) 5.35"
+                ],
+                [
+                    "(2.5) 1.058",
+                    "(2.5) 7.40"
+                ]
+            ]
+        },
+        {
+            "market_name": "Total Goals (Sabah) - 2nd Half (3-Way) \u00a0 \u00e2\u20ac\u00a2 Bets on the strictly Under selection are considered winning bets if the resulting number of goals is strictly lower than the selected value (if level, bets will be losing) \u00e2\u20ac\u00a2 Bets on the Exactly selection are considered winning bets if the resulting number of goals is equal to the selected value \u00e2\u20ac\u00a2 Bets on the strictly Over selection are considered winning bets if the resulting number of goals is strictly higher than the selected value (if level, bets will be losing)",
+            "headers": [
+                "Under",
+                "Exactly",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(2.0) 1.61",
+                    "(2.0) 2.85",
+                    "(2.0) 7.40"
+                ]
+            ]
+        },
+        {
+            "market_name": "Asian Total Goals (Sabah) - 2nd Half",
+            "headers": [
+                "Under",
+                "Over"
+            ],
+            "odds": [
+                [
+                    "(1.5,2.0) 1.37",
+                    "(1.5,2.0) 2.85"
+                ],
+                [
+                    "(2.5,3.0) 1.012",
+                    "(2.5,3.0) 10.75"
+                ]
+            ]
+        },
+        {
+            "market_name": "2nd Half Result + 2nd Half Total Goals",
+            "headers": [
+                "condition",
+                "Yes",
+                "No"
+            ],
+            "odds": [
+                [
+                    "Draw 2nd Half + 2nd Half Total Goals Under 2.5",
+                    "5.65",
+                    "1.099"
+                ],
+                [
+                    "Draw 2nd Half + 2nd Half Total Goals Under 3.5",
+                    "5.65",
+                    "1.099"
+                ],
+                [
+                    "Draw 2nd Half + 2nd Half Total Goals Under 4.5",
+                    "5.20",
+                    "1.117"
+                ],
+                [
+                    "Sabah to Win 2nd Half + 2nd Half Total Goals Over 2.5",
+                    "4.60",
+                    "1.151"
+                ],
+                [
+                    "Sabah to Win 2nd Half + 2nd Half Total Goals Under 2.5",
+                    "1.49",
+                    "2.40"
+                ],
+                [
+                    "Sabah to Win 2nd Half + 2nd Half Total Goals Under 3.5",
+                    "1.23",
+                    "3.64"
+                ],
+                [
+                    "Sabah to Win 2nd Half + 2nd Half Total Goals Under 4.5",
+                    "1.174",
+                    "4.25"
+                ],
+                [
+                    "Sumqayit to Win 2nd Half or Draw 2nd Half + 2nd Half Total Goals Under 2.5",
+                    "5.65",
+                    "1.099"
+                ],
+                [
+                    "Sumqayit to Win 2nd Half or Draw 2nd Half + 2nd Half Total Goals Under 3.5",
+                    "4.95",
+                    "1.131"
+                ],
+                [
+                    "Sumqayit to Win 2nd Half or Draw 2nd Half + 2nd Half Total Goals Under 4.5",
+                    "4.55",
+                    "1.154"
+                ],
+                [
+                    "Sumqayit to Win 2nd Half or Sabah to Win 2nd Half + 2nd Half Total Goals Over 2.5",
+                    "4.00",
+                    "1.194"
+                ],
+                [
+                    "Sumqayit to Win 2nd Half or Sabah to Win 2nd Half + 2nd Half Total Goals Under 2.5",
+                    "1.49",
+                    "2.40"
+                ],
+                [
+                    "Sumqayit to Win 2nd Half or Sabah to Win 2nd Half + 2nd Half Total Goals Under 3.5",
+                    "1.186",
+                    "4.10"
+                ],
+                [
+                    "Sumqayit to Win 2nd Half or Sabah to Win 2nd Half + 2nd Half Total Goals Under 4.5",
+                    "1.136",
+                    "4.85"
+                ],
+                [
+                    "Sabah to Win 2nd Half or Draw 2nd Half + 2nd Half Total Goals Over 2.5",
+                    "4.30",
+                    "1.172"
+                ],
+                [
+                    "Sabah to Win 2nd Half or Draw 2nd Half + 2nd Half Total Goals Under 2.5",
+                    "1.22",
+                    "3.74"
+                ],
+                [
+                    "Sabah to Win 2nd Half or Draw 2nd Half + 2nd Half Total Goals Under 3.5",
+                    "1.033",
+                    "8.40"
+                ]
+            ]
+        }
+    ]
+}
